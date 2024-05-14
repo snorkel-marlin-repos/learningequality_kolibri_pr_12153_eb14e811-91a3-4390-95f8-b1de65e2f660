@@ -1,0 +1,9 @@
+-r base.txt
+
+# These are for building the docs
+sphinx
+sphinx-intl
+sphinx-rtd-theme
+sphinx-autobuild
+m2r
+sphinx-notfound-page
