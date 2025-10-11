@@ -146,7 +146,7 @@ jobs:
         ]
     steps:
     - name: Download ${{ matrix.filename }} artifact
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v5
       with:
         name: ${{ matrix.filename }}
         path: dist
@@ -192,7 +192,7 @@ jobs:
     needs: [block_release_step, whl]
     steps:
     - name: Download WHL artifact
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v5
       with:
         name: ${{ needs.whl.outputs.whl-file-name }}
         path: dist
